@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Regression Suite" parallel="methods" thread-count="3">
+    <test name="UI Tests">
+        <classes>
+            <class name="com.framework.base.Basetest"/>
+            <!--<class name="com.framework.tests.DashboardTest"/>-->
+        </classes>
+    </test>
+</suite>
