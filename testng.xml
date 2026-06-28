@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite">
+    <test name="Selenium Actions UI Verification">
+        <classes>
+            <!-- Replace 'com.example.tests' with your package name -->
+            <!-- Replace 'LoginTest' with your Java class name -->
+            <class name="com.framework.base.Basetest" />
+        </classes>
+    </test>
+</suite>
